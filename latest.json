@@ -1,9 +1,9 @@
 {
-  "version": "0.4.0",
-  "file": "Vortex-Engine-0.4.0.vxupdate",
-  "sha256": "c542a05bc7f056241de36a6cd7b7e0fa0d9624e518d57698f5a157557f33370d",
-  "size": 31055052,
+  "version": "0.5.0",
+  "file": "Vortex-Engine-0.5.0.vxupdate",
+  "sha256": "1f9dfb099f7c8c972a2e2035ca22a50193adac1da3358661d4faff9bf7cca397",
+  "size": 31361117,
   "minRuntime": "45.7.0",
   "page": "https://github.com/SkraPow/vortex-engine/releases/latest",
-  "title": "Six real games to start from, a terrain editor, a new 3D modeler, new graphics, and editing while the game runs."
+  "title": "A new 2D side with its own sprite editor, finished games as Windows programs, objects that do things, and a real moon."
 }
