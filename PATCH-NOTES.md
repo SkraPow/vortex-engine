@@ -1,5 +1,79 @@
 # Patch notes
 
+## 0.4.0
+
+December 31, 2026. Six real games to start from, a terrain editor, a new 3D modeler, new graphics, and editing while the game runs.
+
+### Six new templates, all written in Hurricane
+
+- Summit Circuit: a race against five rivals on a mountain track, with real suspension, drifting, nitro, laps and best times.
+- Cold Valley: survival in a realistic forest valley. Chop trees, gather, craft, build a shelter, light a fire and keep the wolves away.
+- Blockland: an endless land made of blocks, worked out while you walk. Dig, build, craft and save your world.
+- Dead Depot: rounds of the undead in an old depot, with the grainy look of a game from the nineties. Earn points, buy weapons, board up the windows.
+- Echo Station: a story. Wake up on a silent space station, decide what to answer, repair it and fly out through the rings of a planet.
+- Pulse Dash: a fast 2D game of jumps and spikes, in time with the music.
+- The old templates are gone. Projects you made with them still open as before.
+
+### Terrain
+
+- A new Terrain tab: raise, lower, smooth, flatten, carve, stamp and let rain wash the slopes with brushes, all in the 3D view.
+- Paint up to eight ground materials, or let them appear by themselves on slopes and heights. Real grass grows on them and bends as you walk through it.
+- Plant trees, bushes, flowers and rocks with a brush.
+- Height maps: load PNG with 8 or 16 bits, JPG, RAW and R16, and save your land as a height map again.
+- Nine kinds of land to start from, and roads you shape by dragging their points and press into the land.
+
+### Graphics
+
+- A realistic sky that works out how sunlight scatters in the air, with clouds, sunsets, stars and haze. There is a space sky as well, and the soft sky for stylized games.
+- Bounce light, soft shadows that get blurrier with distance, sharp shadows far away, reflections on wet and polished surfaces, and light that shows in mist and dust.
+- Eyes that adapt to dark and bright places, fog that lies in valleys, and deeper water with foam at the shore.
+- Old-school looks: few lines, few colors, dithering and scan lines.
+- Models can be tinted without losing their own details, and every light has a Fading setting for how quickly it gets weaker with distance.
+- More than eighty ready-made models: people, creatures, animals, cars, spaceships, buildings and items, plus realistic trees and plants.
+
+### Live editing
+
+- Change anything while the game runs. Objects, materials, behaviors, physics, the sky, Flow blocks and screens all update in the running game.
+- Code goes into the game as soon as it has no mistakes, and variables keep their values. New scripts start right away.
+- Press F8 to let go of the game: fly around, click things and move them while everything keeps running.
+- What you change stays after you stop and can be undone. One switch puts everything back instead.
+
+### 3D modeler
+
+- Build with parts: drag in shapes, pull their sides, type exact sizes, and let some of them cut holes. Everything can still be changed later.
+- Melt parts together like clay, and add finishing touches such as mirror, repeat, bend, twist, hollow, round edges and rough stone.
+- Shapes for text, gears, stairs, arches, cups, bendy pipes, and anything you draw.
+- Pull faces straight out with the mouse, slice with a line, sculpt with eight brushes on an even skin, and paint face by face.
+- Eleven finished models to take apart, and pictures to trace.
+
+### Learning
+
+- A tutorial with eight short lessons, right inside the editor. It shows where to click and notices when you did it. You find it under Learn on the start screen, and it is offered the first time you start.
+- All settings are visible now. Simple and Pro are gone.
+- Hurricane is marked as the recommended language when you make a script.
+
+### When something goes wrong
+
+- Crash reports in plain words: what happened, why, and what you can do. If the editor closes, a window tells you that your work is safe and opens the engine again.
+- Reports stay on your computer. You can read, copy, save and delete them in Settings, Crash reports.
+
+### Also new
+
+- A button to close a project, next to its name. It asks about unsaved changes first.
+- A new splash screen in the colors of the logo, with moving water, and new music: long, calm chords without water sounds.
+- Your own pictures can be used in the texture editor.
+- “Kind of game” is now “Genre”, and variables live in Flow.
+- Accounts no longer have password rules, and there is a button to show the password.
+
+### Fixed
+
+- Accounts could not be created on some computers.
+- Blocks in Flow, materials and screens could jump out of place or disappear after some actions.
+- Settings and other windows did not scroll, and showed water ripples when clicked.
+- Selecting with a dragged box was slow in big scenes.
+- Compressed GLB models (Draco) never finished loading when you imported them.
+- Names in the particle editor and on other buttons were squeezed or cut off.
+
 ## 0.3.1
 
 December 30, 2026. New versions now arrive by themselves.

@@ -10,8 +10,12 @@ After that the engine keeps itself up to date. Each time it starts it looks here
 
 [What changed in each version](PATCH-NOTES.md)
 
-![Ember Valley open in the scene editor](pictures/scene.png)
+![The start screen with the six starter games](pictures/start.jpg)
 
-![A cutscene in the Animate tab](pictures/animate.png)
+![Cold Valley, a survival game](pictures/cold-valley.jpg)
 
-![A fire in the particle effect editor](pictures/effects.png)
+![Summit Circuit, a racing game](pictures/summit-circuit.jpg)
+
+![Echo Station, a story in space](pictures/echo-station.jpg)
+
+![A robot in the 3D modeler](pictures/modeler.jpg)
