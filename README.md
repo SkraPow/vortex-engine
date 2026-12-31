@@ -12,6 +12,10 @@ After that the engine keeps itself up to date. Each time it starts it looks here
 
 ![The start screen with the six starter games](pictures/start.jpg)
 
+![A 2D game running in the editor](pictures/2d-editor.jpg)
+
+![The sprite editor with a running character](pictures/sprite-editor.jpg)
+
 ![Cold Valley, a survival game](pictures/cold-valley.jpg)
 
 ![Summit Circuit, a racing game](pictures/summit-circuit.jpg)
@@ -19,3 +23,11 @@ After that the engine keeps itself up to date. Each time it starts it looks here
 ![Echo Station, a story in space](pictures/echo-station.jpg)
 
 ![A robot in the 3D modeler](pictures/modeler.jpg)
+
+![Functions such as Timer, Waves and Microphone in the Library](pictures/functions.jpg)
+
+![Turning a project into a finished Windows program](pictures/finished-game.jpg)
+
+![The moon over a meadow](pictures/moon.jpg)
+
+![Northern lights](pictures/northern-lights.jpg)

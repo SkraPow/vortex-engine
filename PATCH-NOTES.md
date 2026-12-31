@@ -1,5 +1,81 @@
 # Patch notes
 
+## 0.5.0
+
+December 31, 2026. A new 2D side with its own sprite editor, finished games as Windows programs, objects that do things, and a real moon.
+
+### 2D is its own world now
+
+- 2D projects have their own toolbar, panels, Inspector and Library. Nothing from 3D gets in the way, and 3D projects stay free of 2D tools.
+- Click a sprite and drag it, straight away. Handles on the corners and sides change its size, the round one turns it, and lines appear when it lines up with something else.
+- Arrow keys move the selection by one pixel, with Shift by ten. Dragging over empty space selects everything inside the frame.
+- Layers: hide, lock, reorder, fade, and let them move slower or faster than the camera for depth.
+- Tile maps: paint levels from the squares of one picture, with a rectangle, fill, mirrored and turned squares, random mixes, squares that join their neighbors, and animated ones. Squares can be solid, sloped or half height.
+- New objects: tile maps, repeating pictures, frames that stretch without blurring, picture fonts, and drawn shapes such as stars, hearts, arrows and your own outlines.
+- Thirteen new 2D behaviors, among them camera follow, jump-through platforms, wrap around, move on a grid, top-down car, and animations that change by themselves when the character runs, jumps or falls.
+
+### New sprite editor
+
+- Double-click a sprite, or right-click it and choose Edit sprite.
+- Frames: drag them into another order, select several, delete them with Delete, and copy and paste them with Ctrl+C and Ctrl+V.
+- Sprite sheets: bring in a sheet and the editor finds out how big its frames are. It can also cut out drawings that do not sit on a grid, and save everything as a sheet again.
+- Several animations in one sprite, each with its own speed, loops, and frames that stay longer. Animated GIFs come in frame by frame.
+- Collision outlines: made automatically and as tight as you like, or drawn by hand, point by point.
+- Points on a sprite, such as a hand or a gun barrel, that your game can ask for. The center point can be moved as well.
+- Mirror, turn, crop, resize, onion skin, symmetrical drawing, selections, shapes and fill.
+
+### Finished games
+
+- File, Make a finished game: your project becomes a Windows program with its own name, icon and version. Players do not need Vortex Engine.
+- Or make a web page that you can put on a website or on itch.io.
+
+### Objects that do things
+
+- The Objects panel starts with functions: Mouse, Keyboard, Gamepad, Touch, Microphone, Audio, Speech, Timer, Clock, Storage, Random, Table, Language, Screen, Clipboard, Score and lives, Waves, Achievements, Day and night, Weather, and Physics.
+- Each one lists what it can do. A click puts it into Flow, and every script language has the same functions.
+- After that come shapes, lights, text, effects and nature, from most to least used. The ready-made game objects are gone.
+
+### Collisions for 3D models
+
+- See and edit what a model collides with. One click fits a box, ball, capsule, cylinder or tight skin, or many small pieces for hollow models like a tent.
+- Add, move, turn and size the pieces in the view.
+
+### Sky and light
+
+- The moon is the real moon, made from NASA pictures. Choose its phase, or let it change a little every night with the Day and night function.
+- Sun and moon can be placed anywhere, with their own size, color, glow and halo.
+- New in the sky: Milky Way, northern lights, shooting stars, rainbows, high clouds, and your own sky pictures, HDR included.
+- Eight skies to start from, such as Golden hour, Full moon and Storm.
+- Lights have warmth in degrees, soft edges, pictures they project, and halos. New kinds: windows that shine softly, and light from far away.
+
+### Lens, color and film
+
+- Film grain looks like film: real clumps of grain that sit in the shadows and midtones, with size, color and amount.
+- Color Fringes is now called Chromatic Aberration, and it splits light into its colors the way a lens does.
+- New: lens flares, curved glass, film stocks, separate colors for shadows, midtones and highlights, film glow, old tape, glitches, printed dots, and cinema bars.
+
+### The editor
+
+- Project cards show the last thing you saw before you left. Opening a project brings you back to the same view.
+- Full screen button next to Play, and a setting that always tests in full screen. It is off at first.
+- Notes for every project, not only shared ones: to-dos, ideas and problems, pinned to objects if you like.
+- The chat box is at the bottom, and new messages rise above it.
+- Many more sliders for sound: clicks, movement, messages, building, water, room, brightness, and music for each place.
+- 256 commands, all of which can have keys of your choice.
+- Choose the color of the editor, how round its corners are, its letters, which tabs you see and in which order.
+- The title bar fits any window width.
+- The scroll bar of the patch notes no longer runs over the title.
+
+### Fixed
+
+- SVG and TGA pictures can be brought in.
+- Walking no longer catches on seams in the floor. Going up slopes and stairs is smooth, at full speed.
+- Rails in the space station stop at the doors.
+
+### Coming next
+
+- The big rebuild of all six templates is version 0.6. After that: the audio editor, the music studio, the character creator, game screens in Flow, Flow and code that stay in step by themselves, and videos in Learn.
+
 ## 0.4.0
 
 December 31, 2026. Six real games to start from, a terrain editor, a new 3D modeler, new graphics, and editing while the game runs.
