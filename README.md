@@ -12,6 +12,14 @@ After that the engine keeps itself up to date. Each time it starts it looks here
 
 ![The start screen](pictures/start.jpg)
 
+![A horde of zombies, one object in the editor](pictures/zombie-horde.jpg)
+
+![A room before and with bounced light](pictures/bounced-light.jpg)
+
+![Lamps and soft shadows in a 2D game](pictures/2d-lights.jpg)
+
+![A crowd of different people](pictures/crowd.jpg)
+
 ![The character creator with a knight](pictures/character-creator.jpg)
 
 ![The music studio playing a piece for orchestra](pictures/music-studio.jpg)

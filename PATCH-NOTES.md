@@ -1,5 +1,53 @@
 # Patch notes
 
+## 0.8.0
+
+January 1, 2027. The power update: crowds of thousands, light that bounces, lamps and shadows in 2D games, and every core of your processor at work.
+
+### Crowds
+
+- A new object, Crowd: hundreds or thousands of people, undead, animals, bats or fish that walk, fly or swim on their own. In a test, 2,000 zombies took under two thousandths of a second per frame to think.
+- They follow somebody around every wall, run away, circle, or stroll. They keep apart, step out of the player’s way, attack, get hurt and fall over.
+- Use anybody: the character creator makes crowds of different people with one click, and every model, animal or creature with animations works too. In 2D games they are your own sprites, seen from above.
+- Shots, explosions and everything that hurts already works on them. A new group of blocks and script functions sends them places, adds more, counts them and finds the nearest one, in Flow and all nine languages.
+- Close ones are drawn in full, those far away in simpler shapes, by the graphics card in a few big steps.
+
+### Bounced light
+
+- Light is now followed from surface to surface while the game runs. Rooms without windows are really dark, sunlight through a door lights them up, colored walls tint what is beside them, and glowing things light their surroundings.
+- It follows changes: open a door, move a wall, switch a lamp, and the light in the room changes with it.
+- The work is done on processor cores that the game leaves free. New 3D projects and the Space Template have it switched on. In your own projects, find Bounced light in the world settings under Light from everywhere.
+
+### Lamps and shadows in 2D games
+
+- Switch on Lamps and shadows in the scene settings of a 2D game: it gets dark, and lamps and spotlights light it up.
+- Everything solid throws soft shadows, also painted tiles. Each object can be told whether it blocks light.
+- Lamps find the bumps in flat pictures, so bricks, stones and pixels look carved.
+- Scenes with many sprites are drawn much faster: 600 sprites now need 24 drawing steps instead of 1,800.
+
+### See what your game costs
+
+- Frames, a new panel: where the time of every frame goes, which script takes how long, how busy each core of the processor is, and a tip in plain words about what to do.
+- Project size, another new panel: what makes your project big, what of it nobody uses, and two buttons that make it smaller. Pictures and recorded sounds are saved in better formats, and unused things are removed after asking you.
+- It can also measure how big a finished game would be, without building one.
+
+### Finished games in more places
+
+- Linux: one file that unpacks and runs on 64-bit Linux, such as Ubuntu or the Steam Deck. The first time, the engine downloads the runtime for it.
+- Phones: a web version on your own website can be installed like an app. It starts from the home screen in full screen, works without internet, and shows touch controls.
+- Web games load faster, and use all processor cores where the browser allows it.
+
+### Under the hood
+
+- A new core: work is split among all processor cores that share one memory, with fast math that handles four numbers at once.
+- New questions for physics, in blocks and scripts: all objects in a ball or a box, what a flying ball would hit, and how steep the ground is.
+- Two new movements for characters: Stagger and Grab at somebody. They also work outside of crowds.
+- Carbon, glass and grille materials of cars now get the sun’s shadows like everything else.
+
+### Learn
+
+- Two new lessons: A crowd of zombies, and Light in a 2D game.
+
 ## 0.7.0
 
 January 1, 2027. The creation update: a music studio, an audio editor, a character creator, Flow and code that follow each other, and videos that show you how.
