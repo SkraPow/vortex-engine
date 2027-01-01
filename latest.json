@@ -1,21 +1,27 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "file": "Vortex-Engine-0.6.0.vxupdate",
-  "size": 128092695,
+  "size": 128242254,
   "parts": [
-    "Vortex-Engine-0.7.0.vxupdate.1",
-    "Vortex-Engine-0.7.0.vxupdate.2"
+    "Vortex-Engine-0.8.0.vxupdate.1",
+    "Vortex-Engine-0.8.0.vxupdate.2"
   ],
-  "whole": "1c7f5b43ab73805d8a36363d9fd5fce71dc273ba785ba51a35a01400b91de221",
+  "whole": "2bd3457f6b10b522548eabead3bbec918f4b0b5006938917459867630b07e200",
   "small": [
     {
+      "from": "0.7.0",
+      "file": "Vortex-Engine-0.8.0-from-0.7.0.vxsmall",
+      "sha256": "056c235fa855ee66efdab02bdfd6ab7856259edbf52f095e8f840ad8b9cdc008",
+      "size": 495002
+    },
+    {
       "from": "0.6.0",
-      "file": "Vortex-Engine-0.7.0-from-0.6.0.vxsmall",
-      "sha256": "577742aa89ecdf4d3a669b1d06b83c68df148fa8ecd0bb05e7cf28e18156339e",
-      "size": 45716466
+      "file": "Vortex-Engine-0.8.0-from-0.6.0.vxsmall",
+      "sha256": "62dbf03ad0ebb1da5310ce49a8558119f19124423c7b1d885b0533ded3034c27",
+      "size": 45855291
     }
   ],
   "minRuntime": "45.7.0",
   "page": "https://github.com/SkraPow/vortex-engine/releases/latest",
-  "title": "The creation update: a music studio, an audio editor, a character creator, Flow and code that follow each other, and videos that show you how."
+  "title": "The power update: crowds of thousands, light that bounces, lamps and shadows in 2D games, and every core of your processor at work."
 }
