@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
-  "file": "Vortex-Engine-0.5.0.vxupdate",
-  "sha256": "1f9dfb099f7c8c972a2e2035ca22a50193adac1da3358661d4faff9bf7cca397",
-  "size": 31361117,
+  "version": "0.6.0",
+  "file": "Vortex-Engine-0.6.0.vxupdate",
+  "sha256": "007e4aa9485cbb8cb7741f767baae23fdb9b301f554fcbec78f3e22a2f721467",
+  "size": 82850658,
   "minRuntime": "45.7.0",
   "page": "https://github.com/SkraPow/vortex-engine/releases/latest",
-  "title": "A new 2D side with its own sprite editor, finished games as Windows programs, objects that do things, and a real moon."
+  "title": "Every template rebuilt from scratch: realistic racing, a wild valley with photorealistic animals, an endless block world, a real spaceship, and much more."
 }
