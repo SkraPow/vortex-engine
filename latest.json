@@ -1,24 +1,24 @@
 {
   "version": "0.8.0",
   "file": "Vortex-Engine-0.6.0.vxupdate",
-  "size": 128242254,
+  "size": 128157869,
   "parts": [
     "Vortex-Engine-0.8.0.vxupdate.1",
     "Vortex-Engine-0.8.0.vxupdate.2"
   ],
-  "whole": "2bd3457f6b10b522548eabead3bbec918f4b0b5006938917459867630b07e200",
+  "whole": "1502d79432e3c78a1ee8dc1067146b7bdc113871c03a289cfbf61571df2d8713",
   "small": [
     {
       "from": "0.7.0",
       "file": "Vortex-Engine-0.8.0-from-0.7.0.vxsmall",
-      "sha256": "056c235fa855ee66efdab02bdfd6ab7856259edbf52f095e8f840ad8b9cdc008",
-      "size": 495002
+      "sha256": "3f4a6d8203a0a434ed27cbe5480072568165d10e73c16d7d6a661c787d6ed27d",
+      "size": 494841
     },
     {
       "from": "0.6.0",
       "file": "Vortex-Engine-0.8.0-from-0.6.0.vxsmall",
-      "sha256": "62dbf03ad0ebb1da5310ce49a8558119f19124423c7b1d885b0533ded3034c27",
-      "size": 45855291
+      "sha256": "f51f5912a37d84ec0e66948117314b4779acd3bd7df630c980f885ba622d1b9f",
+      "size": 45850726
     }
   ],
   "minRuntime": "45.7.0",
