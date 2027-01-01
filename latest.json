@@ -1,9 +1,21 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "file": "Vortex-Engine-0.6.0.vxupdate",
-  "sha256": "007e4aa9485cbb8cb7741f767baae23fdb9b301f554fcbec78f3e22a2f721467",
-  "size": 82850658,
+  "size": 128092695,
+  "parts": [
+    "Vortex-Engine-0.7.0.vxupdate.1",
+    "Vortex-Engine-0.7.0.vxupdate.2"
+  ],
+  "whole": "1c7f5b43ab73805d8a36363d9fd5fce71dc273ba785ba51a35a01400b91de221",
+  "small": [
+    {
+      "from": "0.6.0",
+      "file": "Vortex-Engine-0.7.0-from-0.6.0.vxsmall",
+      "sha256": "577742aa89ecdf4d3a669b1d06b83c68df148fa8ecd0bb05e7cf28e18156339e",
+      "size": 45716466
+    }
+  ],
   "minRuntime": "45.7.0",
   "page": "https://github.com/SkraPow/vortex-engine/releases/latest",
-  "title": "Every template rebuilt from scratch: realistic racing, a wild valley with photorealistic animals, an endless block world, a real spaceship, and much more."
+  "title": "The creation update: a music studio, an audio editor, a character creator, Flow and code that follow each other, and videos that show you how."
 }

@@ -1,2 +1,4 @@
 *.vxupdate binary
+*.vxupdate.* binary
+*.vxsmall binary
 latest.json -text
