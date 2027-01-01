@@ -1,5 +1,116 @@
 # Patch notes
 
+## 0.6.0
+
+January 1, 2027. Every template rebuilt from scratch: realistic racing, a wild valley with photorealistic animals, an endless block world, a real spaceship, and much more.
+
+### New on the start screen
+
+- Blank 3D and Blank 2D now sit at the top center, above all templates.
+- Both are really blank. Blank 3D gives you a wide floor with a grid to measure by, open sea that you can swim in, and sky. Blank 2D starts with nothing but a deep blue background.
+- The templates are now simply called what they are: Survival, Race, Zombie, Voxel, Space and Rhythm Template.
+- New cover pictures for all of them.
+- The opening animation runs smoothly now and plays to its end.
+- Updates are smaller from now on: after this one, the engine only downloads what has changed.
+
+### Survival Template
+
+- A mountain lake, a waterfall, a stream through the woods, a slow river and two more lakes. You can swim everywhere, and the stream carries you along.
+- Cabins, ruins, a lookout, a stone tower, standing stones, camps, a plane wreck, an old mine and a pier stand in different places in every new game. Look inside: somebody left crates behind.
+- Ten wild animals with real fur: bear, wolf, boar, moose, buck, doe, ibex, lynx, fox and hare. Shy ones run, strong ones warn you first and then attack, and wolves hunt at night.
+- You have a dog. It stays close, barks when danger is near and fights off wolves.
+- New things to do: spear fish, roast meat over a fire, take hides and sew a warm coat, find tins, medicine and an axe.
+
+### Race Template
+
+- A new mountain road around a lake in autumn, with five rivals that drive their own line.
+- Cars with real weight: six gears, tires that grip and slide, drifts you can hold and catch, and nitro.
+- Realistic car models, real engine recordings, and a dashboard in MPH.
+- Asphalt with real stones, cracks and puddles, wild grass and bushes at the roadside, steel rails, and light that shines through the leaves.
+
+### Voxel Template
+
+- A new land every time you start a new game. One of a million.
+- 24 biomes with canyons, volcanoes, floating islands, villages and temples, and dozens of blocky animals, creatures and monsters.
+- Survival with hunger, thirst, armor, farming, cooking, crafting and building.
+- Water you can see into, bushy leaves, falling leaves that pile up, long shadows and block clouds.
+- Your hands hold real 3D tools. Attacks run into combos, wide weapons hit several enemies, and heavy ones stagger them.
+- Full swimming, and blocks with see-through parts such as glass, doors and ladders.
+
+### Zombie Template
+
+- A bus depot at night in the rough look of the first 3D consoles.
+- Your own arms and eight new weapons with full reloads. Buy them off the walls or try the lucky box.
+- Nail the boards back onto the windows, drink what the old machines still sell, and improve weapons at the forge.
+- The dead lose arms, legs and heads, and blood stays on walls and floors.
+
+### Space Template
+
+- A real ship with halls, cabins, a reactor, a hangar and a bridge, and panels that have real depth.
+- Parts of the ship have no gravity: push yourself off, grab rails, and mind your momentum. You can also climb the outer hull.
+- The planet, its rings and the asteroids now look like photos from a space probe.
+
+### Rhythm Template
+
+- A completely new game: a glowing fish leaps from lantern to lantern through the deep sea, and every leap you time well plays a note of the melody.
+- Hop, dive and glide, keep your run going, and watch the whole sea dance to the song. The Relaxed mode gives you more time for every note.
+
+### Zoom and outlines in the editor
+
+- What you select now gets an outline that follows its real shape instead of a box. It stays faintly visible behind walls.
+- Whatever the mouse is over gets a softer outline, so you see what a click will select. Pointing at a name in the Objects list shows it in the scene too.
+- Choose the color and thickness of the outline in Settings, under Look and motion.
+- Point at something and roll the mouse wheel: the view moves closer to exactly that spot, from across the map down to a pebble.
+- The plus and minus buttons above the view magnify the picture without moving the camera, up to 40 times. Ctrl with plus or minus does the same, and Alt with the mouse wheel. Ctrl+0 goes back to 100%.
+- Press Z and drag a box around something to see it up close. Home shows the whole scene.
+- All of this works in 3D and 2D, and only while you edit. Your games keep their own camera.
+
+### Menus
+
+- All six templates share one main menu in the Vortex style: flowing water, the game's own scene moving behind it, settings, and the keys of the game.
+- The same parts are yours to use in Game UI: Flowing water, Key hints, slanted and wide lettering that fades between two colors, and buttons with wave corners. The ready-made Main menu uses them too.
+- A screen can show the scene through a camera of its own that sways gently, send other screens away while it is open, and let its parts flow in one after the other.
+
+### New objects and tools
+
+- River: running water along a line of points, with rapids and waterfalls where it is steep. One button digs its bed into the land. Players and floating things drift with it.
+- Under water, everything fades into the color of the water and the surface shines above you.
+- Background: works like a tiled background. Make it bigger and the picture repeats instead of stretching. Choose one of six ready pictures, draw your own or import one.
+- Tile maps start with a finished set of tiles and a small level to paint on.
+- Sprite frames: drag them anywhere, or use the arrows on both sides of the selected frame.
+- Eleven animals with fur, ten of them wild and a Labrador, and sixteen old buildings and props are in the Library, all free to use in your own games.
+- Roads can have guard rails, marker posts, a power line and wet patches.
+- Planets with seas, clouds and rings, and a behavior called Weightless movement for everything without gravity.
+
+### Cars
+
+- Acceleration replaces Engine and Horsepower, and Top speed is now simply Speed, shown in MPH. You can switch to KM/H.
+- Older projects are converted for you.
+
+### Graphics
+
+- Clouds throw moving shadows on the ground. Look under Sky for Shadows on the ground.
+- Surface depth: gravel, asphalt and panels have real height close up. You can set it in the graphics settings.
+- Real volumetric clouds, reflections that follow the scene, lens effects, film colors and finer grass.
+- A rough look with big pixels and wobbling corners, as on old consoles.
+
+### For your scripts
+
+- level_ground, clear_plants and water_level shape and measure the land while a game runs, and create_prefab can turn what it places.
+- keep_value and kept_value store a single value, such as a high score, until the next time the game is played.
+- in_water tells whether something is in the water, and pow calculates powers.
+
+### Fixed
+
+- Finished games showed plain boxes where models should be. If you made a game with version 0.5.0, make it again.
+- Projects with many models loaded every model several times. They open much faster now and need far less memory.
+- Finished games carried along every built-in model, used or not. An empty game is now about four times smaller.
+- Small plants such as ferns and reeds could not be picked up, so the stone axe could never be made.
+- New world in the block game kept a patch of the old land around the player.
+- Sprites with soft edges turned hard when a script changed their opacity.
+- A double-click on something in the Library added it twice.
+- Particle effects showed too few or too large particles in some scenes.
+
 ## 0.5.0
 
 December 31, 2026. A new 2D side with its own sprite editor, finished games as Windows programs, objects that do things, and a real moon.
