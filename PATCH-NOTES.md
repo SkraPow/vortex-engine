@@ -1,5 +1,58 @@
 # Patch notes
 
+## 0.7.0
+
+January 1, 2027. The creation update: a music studio, an audio editor, a character creator, Flow and code that follow each other, and videos that show you how.
+
+### Flow and code are one
+
+- Every script of your project now shows up in Flow as blocks, in all nine languages. Change a block and the script changes. Type in the script and the blocks change.
+- Your code stays yours: changing a block changes only the lines it stands for. Comments, empty lines and your own style are left alone.
+- All six game templates open in Flow with their complete logic as blocks: more than 3,700 of them, sorted into titled frames. Take a real game apart and see how it works.
+- New blocks for everything code can say: functions inside functions, kinds of things (classes) with what they remember and what they can do, lists of names, steps handed to another function, try, match, loops, waiting, formulas in any field, and notes.
+- The blocks of your whole game can be opened and edited as a script as well.
+- Typing “on” in a Hurricane script now offers the events and completes them properly.
+
+### Blocks for the screen
+
+- A new group of blocks puts things on the player's screen without drawing a menu first: text, bars, hearts and other icons, pictures, buttons, titles, numbers that float up, a crosshair, and markers that point to a place in the world.
+- They work the same way in all script languages.
+
+### Character creator
+
+- Shape a person with more than 90 sliders: body, age, height, muscles, head, eyes, nose, mouth, ears.
+- Skin, freckles, wrinkles, scars, make-up, face paint, eyes that glow, ten hairstyles, beards, eyebrows and lashes.
+- Dress them in real clothes, or cut your own from 12 fabrics and 7 patterns: shirts, dresses, robes, armor, helmets, capes, boots and more.
+- 19 ready-made people to begin with, from a knight to a grandmother, and a button for somebody new by chance.
+- They can walk, run, climb, swim and dance right away, they blink, and two new blocks let them show feelings and talk.
+- Put them into your game as the player or as somebody who walks around. Three levels of detail, down to one for big crowds.
+
+### Music studio
+
+- A full studio for your game's music: a rack of channels with a step sequencer, a piano roll, a song view with tracks and automation, and a mixer.
+- 186 instruments: a complete orchestra, pianos, guitars, basses, choirs, world instruments, synthesizers and drum machines. Layer as many as you like.
+- Every synthesizer can be opened and shaped, and every mixer channel takes effects, with a live equalizer.
+- No idea how to start? Pick one of 18 styles and the studio writes a whole piece that you can change note by note.
+- One click puts the music into your game. It loops without a gap, and its parts can fade in and out while you play, for music that follows the action.
+- Opens and saves MIDI files, and exports WAV and OGG.
+
+### Audio editor
+
+- See and edit any sound: cut, copy, fade, turn around, stretch, change the pitch, take out noise, and undo every step.
+- More than 40 effects with live preview, from echo and reverb to robot voices, old radios and underwater.
+- Record with your microphone, or make arcade sounds from scratch.
+- You can also change the sounds that come with the engine. Your version then plays everywhere instead.
+
+### Learn
+
+- Videos in the Learn tab show the most important things in under a minute each, with captions. From every video you can go straight to trying it yourself.
+- New lessons for the new tools.
+
+### Small things
+
+- The Library has New character, New song and New sound.
+- The editor no longer grows wider than its window when a project has many scripts.
+
 ## 0.6.0
 
 January 1, 2027. Every template rebuilt from scratch: realistic racing, a wild valley with photorealistic animals, an endless block world, a real spaceship, and much more.

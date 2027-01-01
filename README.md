@@ -12,6 +12,18 @@ After that the engine keeps itself up to date. Each time it starts it looks here
 
 ![The start screen](pictures/start.jpg)
 
+![The character creator with a knight](pictures/character-creator.jpg)
+
+![The music studio playing a piece for orchestra](pictures/music-studio.jpg)
+
+![The Race Template's code as Flow blocks](pictures/flow-race.jpg)
+
+![A C# class as Flow blocks](pictures/flow-class.jpg)
+
+![The audio editor](pictures/audio-editor.jpg)
+
+![A video on the Learn page](pictures/learn-video.jpg)
+
 ![The main menus of the six templates: Survival, Race, Zombie, Voxel, Space and Rhythm](pictures/menus.jpg)
 
 ![Survival Template: a bear in the stream under a waterfall](pictures/survival.jpg)
