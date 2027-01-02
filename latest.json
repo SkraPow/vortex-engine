@@ -1,27 +1,33 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.9",
   "file": "Vortex-Engine-0.6.0.vxupdate",
-  "size": 128157869,
+  "size": 128131047,
   "parts": [
-    "Vortex-Engine-0.8.0.vxupdate.1",
-    "Vortex-Engine-0.8.0.vxupdate.2"
+    "Vortex-Engine-0.8.9.vxupdate.1",
+    "Vortex-Engine-0.8.9.vxupdate.2"
   ],
-  "whole": "1502d79432e3c78a1ee8dc1067146b7bdc113871c03a289cfbf61571df2d8713",
+  "whole": "f5c4fbb84982a6a7cb8665376744da0e72f1846874d1157800e639ebfe2b54a3",
   "small": [
     {
+      "from": "0.8.0",
+      "file": "Vortex-Engine-0.8.9-from-0.8.0.vxsmall",
+      "sha256": "91b2481ca35008e0d0223eccc15904149416f229b791484e98351b5cb89febb5",
+      "size": 910339
+    },
+    {
       "from": "0.7.0",
-      "file": "Vortex-Engine-0.8.0-from-0.7.0.vxsmall",
-      "sha256": "3f4a6d8203a0a434ed27cbe5480072568165d10e73c16d7d6a661c787d6ed27d",
-      "size": 494841
+      "file": "Vortex-Engine-0.8.9-from-0.7.0.vxsmall",
+      "sha256": "7fb37cd6a5c789034a8e84b52aabd6b1af600f82960df31f0f62ff4685e63962",
+      "size": 1026044
     },
     {
       "from": "0.6.0",
-      "file": "Vortex-Engine-0.8.0-from-0.6.0.vxsmall",
-      "sha256": "f51f5912a37d84ec0e66948117314b4779acd3bd7df630c980f885ba622d1b9f",
-      "size": 45850726
+      "file": "Vortex-Engine-0.8.9-from-0.6.0.vxsmall",
+      "sha256": "60b7551fa91fe95a7ee0af8893855c5ed24210b6a23bd696f0e69dcd8cfd2f89",
+      "size": 46372484
     }
   ],
   "minRuntime": "45.7.0",
   "page": "https://github.com/SkraPow/vortex-engine/releases/latest",
-  "title": "The power update: crowds of thousands, light that bounces, lamps and shadows in 2D games, and every core of your processor at work."
+  "title": "Fixes from the first day with 0.8.0: shooting, freezes, things that went missing, and a new sky for block worlds."
 }
