@@ -1,5 +1,26 @@
 # Patch notes
 
+## 0.8.9
+
+January 2, 2027. Fixes from the first day with 0.8.0: shooting, freezes, things that went missing, and a new sky for block worlds.
+
+### Fixed
+
+- Zombie Template: every click shoots, also while you aim, and the fire animation plays once instead of forever. The same fix reaches every model with movements of its own.
+- Rhythm Template: the Play button starts the song.
+- Opening the Space Template, explosions and changing weather no longer freeze the engine while the graphics card builds materials. They are built in the background, with a small note that counts down.
+- A material the graphics card refuses is replaced by a simple one, so objects do not disappear.
+- Crowds and trees no longer go missing at the edge of the picture when you turn.
+- Clouds stay smooth while the weather changes.
+- Shadows start right at the object, and the light of an explosion is where the explosion is.
+- Crowds find their way around walls.
+
+### New look
+
+- Block worlds: a square sun and moon, shaded clouds in two layers, and new colors for day, evening and night.
+- Voxel Template: you start in an open place, and the menu looks over the land.
+- New pictures for the Voxel and Zombie templates, and weapons stay hidden while a menu is open.
+
 ## 0.8.0
 
 January 1, 2027. The power update: crowds of thousands, light that bounces, lamps and shadows in 2D games, and every core of your processor at work.
